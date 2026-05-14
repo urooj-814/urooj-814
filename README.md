@@ -1,16 +1,28 @@
 ## Hi there 👋
 
-<!--
-**urooj-814/urooj-814** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👋 Hi, I’m Urooj Gul
 
-Here are some ideas to get you started:
+💻 Student passionate about cybersecurity & building meaningful tech
+🔐 Focused on learning networking, systems, and ethical hacking fundamentals
+🚀 Always improving discipline, skills, and consistency
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Learning
+Networking (OSI Model, Data Link Layer, Switches, MAC Addressing)
+Cybersecurity basics 🔐
+Linux fundamentals 🐧
+Problem solving & logic building
+
+🎯 Goals
+Become a skilled cybersecurity expert
+Build real-world security projects
+Get into a strong university / tech career path
+Stay consistent and disciplined every day
+
+🧠 Projects (Coming Soon)
+Beginner networking notes repository
+Cybersecurity learning roadmap
+Small practice labs & scripts
+
+📫 Connect With Me
+GitHub: https://github.com/urooj-814
+
